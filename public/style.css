@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  background-color: #8d99ae;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #e0e1dd;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.konkour_container {
+  margin-top: 400px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #4324b6;
+  color: #fff;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: large;
+}
+
+button:first-child {
+  margin-right: 5px;
+}
+
+#signup-form {
+  width: 95% ;
+}
+
+#login-form {
+  width: 95%;
+}
+
+#sabt_nam_konkour {
+  direction: rtl;
+}
